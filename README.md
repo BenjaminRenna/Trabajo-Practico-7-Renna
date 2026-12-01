@@ -2,6 +2,7 @@
 
 **Alumno:** Benjamín Renna  
 **Video de funcionamiento:** [Ver video demostrativo](https://drive.google.com/file/d/1WlJikKwQmZ3aXDuAROKurlPB5MCMMR0L/view?usp=sharing)
+Nota: Al final del video se enfoca la terminal de linux, ese comando es ejecutado para poder establecer la conexion serial mediante un puerto virtual
 
 ## Descripción del proyecto
 Sistema de monitoreo y control bidireccional entre Arduino y una interfaz gráfica en Processing mediante comunicación serie (UART a 9600 baudios):
