@@ -1,7 +1,7 @@
 # TP7 - Entorno Gráfico y Periférico
 
 **Alumno:** Benjamín Renna  
-**Video de funcionamiento:** [Ver video demostrativo](PEGAR_LINK_DEL_VIDEO)
+**Video de funcionamiento:** [Ver video demostrativo](https://drive.google.com/file/d/1WlJikKwQmZ3aXDuAROKurlPB5MCMMR0L/view?usp=sharing)
 
 ## Descripción del proyecto
 Sistema de monitoreo y control bidireccional entre Arduino y una interfaz gráfica en Processing mediante comunicación serie (UART a 9600 baudios):
